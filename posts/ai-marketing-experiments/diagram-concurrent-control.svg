@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="476" viewBox="0 0 720 476" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">동시 대조군으로 AI 기여 확인하기</title>
+  <desc id="desc">도입 전후에는 쿠폰과 계절 수요가 섞이고, 이용 여부로 나누면 구매 의도가 섞입니다. 같은 기간의 적격 고객을 무작위 배정하고 가격, 쿠폰, 예산을 동일하게 유지한 채 구매 결과를 비교합니다.</desc>
+  <rect width="720" height="476" rx="22" fill="#f5f0e6"/>
+  <g font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="#182b34">
+    <rect x="24" y="24" width="326" height="114" rx="14" fill="#f2ded2"/>
+    <rect x="370" y="24" width="326" height="114" rx="14" fill="#f2ded2"/>
+    <g text-anchor="middle">
+      <g font-size="32" font-weight="700" fill="#633821">
+        <text x="187" y="69">도입 전후 비교</text>
+        <text x="533" y="69">이용자 비교</text>
+      </g>
+      <g font-size="28">
+        <text x="187" y="110">쿠폰·계절 수요가 섞임</text>
+        <text x="533" y="110">구매 의도가 섞임</text>
+      </g>
+      <rect x="24" y="155" width="672" height="296" rx="16" fill="#e2eee8"/>
+      <text x="360" y="203" font-size="34" font-weight="700" fill="#174e47">적격 고객 무작위 배정</text>
+      <path d="M360 220v15m-173 19v-19h346v19" fill="none" stroke="#3e685f" stroke-width="3"/>
+      <path d="m180 250 7 9 7-9m332 0 7 9 7-9" fill="none" stroke="#3e685f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="52" y="267" width="270" height="62" rx="10" fill="#fffdf7"/>
+      <rect x="398" y="267" width="270" height="62" rx="10" fill="#174e47"/>
+      <g font-size="32" font-weight="700">
+        <text x="187" y="309">기존 경험</text>
+        <text x="533" y="309" fill="#fffdf7">AI 경험</text>
+      </g>
+      <text x="360" y="372" font-size="29">같은 기간 · 같은 가격·쿠폰·예산</text>
+      <path d="M154 390h412" stroke="#a4bfb3" stroke-width="2"/>
+      <text x="360" y="426" font-size="33" font-weight="700" fill="#174e47">두 집단의 구매 결과 비교</text>
+    </g>
+  </g>
+</svg>
