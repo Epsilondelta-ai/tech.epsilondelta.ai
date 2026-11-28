@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="492" viewBox="0 0 720 492" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">배정 단위와 ITT 분모</title>
+  <desc id="desc">고객당 매출 실험은 고객 식별자를, 광고 제목 실험은 상품을 배정 단위로 삼을 수 있습니다. 주 분석에는 AI를 이용한 고객, 이용하지 않은 고객, 오류 후 기존 경험으로 돌아간 고객 모두를 최초 배정군에 포함합니다.</desc>
+  <rect width="720" height="492" rx="22" fill="#f5f0e6"/>
+  <g font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="#182b34" text-anchor="middle">
+    <text x="360" y="53" font-size="35" font-weight="700">목표에 맞는 무작위 배정 단위</text>
+    <rect x="24" y="72" width="326" height="104" rx="14" fill="#fffdf7"/>
+    <rect x="370" y="72" width="326" height="104" rx="14" fill="#fffdf7"/>
+    <g font-size="32" font-weight="700" fill="#174e47">
+      <text x="187" y="115">고객 단위</text>
+      <text x="533" y="115">상품 단위</text>
+    </g>
+    <g font-size="28">
+      <text x="187" y="151">예: 고객당 매출</text>
+      <text x="533" y="151">예: 광고 제목</text>
+    </g>
+    <rect x="24" y="193" width="672" height="274" rx="16" fill="#e2eee8"/>
+    <text x="360" y="240" font-size="34" font-weight="700" fill="#174e47">상담 실험에서 AI에 배정된 고객</text>
+    <path d="M360 255v14M150 285v-16h420v16m-210-16v16" fill="none" stroke="#547368" stroke-width="3"/>
+    <g fill="#fffdf7">
+      <rect x="50" y="286" width="200" height="65" rx="10"/>
+      <rect x="260" y="286" width="200" height="65" rx="10"/>
+      <rect x="470" y="286" width="200" height="65" rx="10"/>
+    </g>
+    <g font-size="28" font-weight="700">
+      <text x="150" y="328">정상 이용</text>
+      <text x="360" y="328">미이용</text>
+      <text x="570" y="328">오류 후 복귀</text>
+    </g>
+    <path d="M150 357v13h420v-13m-210 0v28m-7-8 7 8 7-8" fill="none" stroke="#547368" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="394" width="620" height="53" rx="10" fill="#174e47"/>
+    <text x="360" y="431" font-size="32" font-weight="700" fill="#fffdf7">모두 최초 배정군 분모에 포함</text>
+  </g>
+</svg>

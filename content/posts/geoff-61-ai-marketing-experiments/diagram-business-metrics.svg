@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="462" viewBox="0 0 720 462" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">행동 지표에서 고객당 공헌이익까지</title>
+  <desc id="desc">클릭과 구매 전환율은 행동 지표입니다. 주문 매출에서 취소와 환불을 빼면 순매출이 됩니다. 상품 원가, 결제·배송비, AI 추론 비용을 더 빼고 고객당 공헌이익을 비교합니다. 오답, 지연, 반품, 평점도 함께 확인합니다.</desc>
+  <rect width="720" height="462" rx="22" fill="#f5f0e6"/>
+  <g font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="#182b34">
+    <rect x="24" y="23" width="672" height="80" rx="14" fill="#fffdf7"/>
+    <path d="M265 39v49" stroke="#cfcec1" stroke-width="2"/>
+    <text x="48" y="73" font-size="32" font-weight="700">행동 지표</text>
+    <text x="291" y="73" font-size="30">클릭 · 참여 · 구매 전환</text>
+    <rect x="24" y="118" width="672" height="249" rx="14" fill="#e2eee8"/>
+    <g font-size="31">
+      <text x="48" y="163" font-weight="700">주문 매출</text>
+      <text x="291" y="163">− 취소·환불</text>
+      <text x="48" y="218" font-weight="700">순매출</text>
+      <text x="291" y="218">− 원가·결제비·배송비</text>
+      <text x="291" y="263">− AI 추론 비용</text>
+    </g>
+    <path d="M48 181h624" stroke="#a8c3b7" stroke-width="2"/>
+    <rect x="45" y="291" width="630" height="56" rx="10" fill="#174e47"/>
+    <text x="360" y="330" text-anchor="middle" font-size="34" font-weight="700" fill="#fffdf7">고객당 공헌이익 비교</text>
+    <rect x="24" y="382" width="672" height="56" rx="12" fill="#f2ded2"/>
+    <text x="48" y="421" font-size="29" font-weight="700" fill="#633821">보호 지표</text>
+    <text x="291" y="421" font-size="29">오답 · 지연 · 반품 · 평점</text>
+  </g>
+</svg>
