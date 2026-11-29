@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">카탈로그와 판매 조건으로 추천 자격 확인</title>
+  <desc id="desc">상품 규격과 설치 여유로 공간 적합성을 확인하고, 옵션별 재고와 도착 가능일로 구매 가능성을 확인합니다. 두 조건이 확인된 후보 안에서 프로모션을 적용합니다.</desc>
+  <rect width="720" height="440" rx="22" fill="#f7efe2"/>
+  <g font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="#1c3036" text-anchor="middle">
+    <text x="360" y="60" font-size="35" font-weight="700">추천 전에 확인할 상품 정보</text>
+    <rect x="32" y="88" width="316" height="142" rx="15" fill="#fffdf8" stroke="#cfbc9f" stroke-width="2"/>
+    <rect x="372" y="88" width="316" height="142" rx="15" fill="#fffdf8" stroke="#cfbc9f" stroke-width="2"/>
+    <g font-size="32" font-weight="700">
+      <text x="190" y="135">카탈로그</text>
+      <text x="530" y="135">판매 가용성</text>
+    </g>
+    <g font-size="29">
+      <text x="190" y="175">상품 규격</text>
+      <text x="190" y="210">설치 여유 공간</text>
+      <text x="530" y="175">선택 옵션의 재고</text>
+      <text x="530" y="210">도착 가능일</text>
+    </g>
+    <path d="M190 233v21h340v-21m-170 21v18m-7-7 7 7 7-7" stroke="#657e76" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="65" y="278" width="590" height="61" rx="12" fill="#18564f"/>
+    <text x="360" y="319" font-size="33" font-weight="700" fill="#fffdf8">두 조건을 확인해 추천 자격 판단</text>
+    <path d="M360 341v15m-7-7 7 7 7-7" stroke="#657e76" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="65" y="362" width="590" height="49" rx="12" fill="#f0ddd0"/>
+    <text x="360" y="395" font-size="29" fill="#683d32">자격을 갖춘 후보 안에서 프로모션 적용</text>
+  </g>
+</svg>
