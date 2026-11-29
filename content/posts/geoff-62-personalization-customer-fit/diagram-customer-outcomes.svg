@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">추천 노출부터 구매 후까지 살펴볼 지표</title>
+  <desc id="desc">상품을 탐색할 때 카테고리 탐색 폭을, 주문 시점에는 당일 전환율을 살핍니다. 구매 이후에는 반품 사유와 규격 문의율을 함께 봅니다. 클릭과 구매 기록은 추천에 노출된 범위에서 관찰된 행동입니다.</desc>
+  <rect width="720" height="440" rx="22" fill="#f7efe2"/>
+  <g font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="#1c3036">
+    <text x="39" y="62" font-size="35" font-weight="700">고객이 상품을 본 뒤에 살필 것</text>
+    <path d="M78 117H645m-9-8 9 8-9 8" fill="none" stroke="#6e857e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="136" cy="117" r="8" fill="#18564f"/>
+    <circle cx="360" cy="117" r="8" fill="#18564f"/>
+    <circle cx="584" cy="117" r="8" fill="#18564f"/>
+    <rect x="32" y="143" width="208" height="156" rx="15" fill="#fffdf8"/>
+    <rect x="256" y="143" width="208" height="156" rx="15" fill="#fffdf8"/>
+    <rect x="480" y="143" width="208" height="156" rx="15" fill="#18564f"/>
+    <g font-size="32" font-weight="700" text-anchor="middle">
+      <text x="136" y="191">탐색</text>
+      <text x="360" y="191">주문</text>
+      <text x="584" y="191" fill="#fffdf8">구매 후</text>
+    </g>
+    <g font-size="30" text-anchor="middle">
+      <text x="136" y="237">카테고리</text>
+      <text x="136" y="274">탐색 폭</text>
+      <text x="360" y="237">당일 전환율</text>
+      <text x="584" y="237" fill="#fffdf8">반품 사유</text>
+      <text x="584" y="274" fill="#fffdf8">규격 문의율</text>
+    </g>
+    <rect x="32" y="322" width="656" height="84" rx="14" fill="#f0ddd0"/>
+    <text x="55" y="357" font-size="29" font-weight="700" fill="#683d32">클릭·구매 기록이 보여주는 것</text>
+    <text x="55" y="390" font-size="28" fill="#683d32">추천에 노출된 범위에서의 행동</text>
+  </g>
+</svg>

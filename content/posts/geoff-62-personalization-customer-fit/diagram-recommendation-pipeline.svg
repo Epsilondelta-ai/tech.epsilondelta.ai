@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">상품 후보를 추려 추천 순서를 정하는 과정</title>
+  <desc id="desc">카탈로그에서 후보를 찾고, 필수 규격과 예산 및 옵션별 재고와 배송 조건을 통과한 상품만 점수화합니다. 적합성과 현재 의도를 기준으로 정렬하고, 적합성이 비슷한 대안 사이에서 수익성과 선택 폭을 조율합니다.</desc>
+  <rect width="720" height="440" rx="22" fill="#f7efe2"/>
+  <g font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="#1c3036">
+    <text x="40" y="62" font-size="35" font-weight="700">추천에 올릴 자격과 보여줄 순서</text>
+    <path d="M51 110v280" stroke="#a6b4a8" stroke-width="3"/>
+    <g stroke="#f7efe2" stroke-width="3">
+      <circle cx="51" cy="125" r="9" fill="#577477"/>
+      <circle cx="51" cy="207" r="9" fill="#18564f"/>
+      <circle cx="51" cy="289" r="9" fill="#577477"/>
+      <circle cx="51" cy="371" r="9" fill="#577477"/>
+    </g>
+    <rect x="79" y="90" width="601" height="70" rx="12" fill="#fffdf8"/>
+    <rect x="79" y="172" width="601" height="70" rx="12" fill="#18564f"/>
+    <rect x="79" y="254" width="601" height="70" rx="12" fill="#fffdf8"/>
+    <rect x="79" y="336" width="601" height="70" rx="12" fill="#fffdf8"/>
+    <g font-size="32" font-weight="700">
+      <text x="99" y="136">후보 생성</text>
+      <text x="99" y="218" fill="#fffdf8">자격 필터</text>
+      <text x="99" y="300">점수화</text>
+      <text x="99" y="382">재정렬</text>
+    </g>
+    <g font-size="29">
+      <text x="258" y="136">상품군에서 후보 찾기</text>
+      <text x="258" y="218" fill="#fffdf8">필수 규격·예산·재고·배송 확인</text>
+      <text x="258" y="300">적합성·현재 의도로 정렬</text>
+      <text x="258" y="382">비슷한 대안의 마진·선택 폭 조율</text>
+    </g>
+  </g>
+</svg>
