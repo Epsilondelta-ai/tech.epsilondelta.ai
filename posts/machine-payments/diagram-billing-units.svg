@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="402" viewBox="0 0 640 402" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">상품의 과금 단위</title>
+  <desc id="desc">요청형은 작업을 제출할 때, 세션형은 사용 시간이나 처리량에 따라, 가변 정산형은 상한 안에서 실제 사용량에 따라 과금하는 사례를 비교합니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0l8 4-8 4z" fill="#416b69"/>
+    </marker>
+  </defs>
+  <rect width="640" height="402" rx="16" fill="#f6eddd"/>
+  <g font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="#142e39">
+    <text x="32" y="53" font-size="32" font-weight="700">어디에서 과금할까?</text>
+    <path d="M32 69h576" stroke="#9fada2" stroke-width="2"/>
+    <g font-size="29" font-weight="700">
+      <text x="42" y="124">요청 단위</text>
+      <text x="42" y="218">세션·스트리밍</text>
+      <text x="42" y="312">가변 정산</text>
+    </g>
+    <path d="M237 93v67m0 27v67m0 27v67" stroke="#416b69" stroke-width="4"/>
+    <g font-size="27">
+      <text x="260" y="121" font-weight="700">요청마다 건별 과금</text>
+      <text x="260" y="156">예: 리서치 제출 과금 · 조회 무료</text>
+      <text x="260" y="215" font-weight="700">시간이나 처리량을 계량</text>
+      <text x="260" y="250">예: 브라우저 시간 · 검증 행</text>
+      <text x="260" y="309" font-weight="700">상한 내 실제 사용량 정산</text>
+      <text x="260" y="344">예: 문서 변환에 쓴 연산량</text>
+    </g>
+    <path d="M32 175h576m-576 94h576m-576 94h576" stroke="#d4cbbb" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="407" viewBox="0 0 640 407" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">국내 도입 전 확인할 가용성</title>
+  <desc id="desc">공개 문서와 초기 구현에서 프로토콜 기능을 확인합니다. 실제 적용 전 판매자 계정과 구매자 지갑의 지역, 프리뷰 접근 조건을 확인한 뒤 지원 조건에 따라 샌드박스나 내부 정산에서 검증합니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0l8 4-8 4z" fill="#416b69"/>
+    </marker>
+  </defs>
+  <rect width="640" height="407" rx="16" fill="#f6eddd"/>
+  <g font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="#142e39">
+    <path d="M52 62v243" stroke="#97ada1" stroke-width="4"/>
+    <circle cx="52" cy="62" r="11" fill="#215a56"/>
+    <circle cx="52" cy="151" r="11" fill="#215a56"/>
+    <circle cx="52" cy="269" r="11" fill="#215a56"/>
+    <text x="83" y="63" font-size="30" font-weight="700">공개 문서와 초기 구현</text>
+    <text x="83" y="101" font-size="26">결제 요구·자격증명·영수증 규격 확인</text>
+    <text x="83" y="152" font-size="30" font-weight="700">우리 회사의 실제 이용 조건</text>
+    <text x="83" y="190" font-size="26">판매자 계정과 구매자 지갑의 지원 지역</text>
+    <text x="83" y="224" font-size="26">프리뷰 접근 가능 여부</text>
+    <text x="83" y="270" font-size="30" font-weight="700">이용 조건에 맞춰 검증</text>
+    <rect x="83" y="289" width="525" height="88" rx="10" fill="#dce8df"/>
+    <text x="101" y="324" font-size="26">지원 지역 계정 → 샌드박스</text>
+    <text x="101" y="358" font-size="26">국내 법인 중심 → 선불 크레딧·내부 정산</text>
+  </g>
+</svg>
