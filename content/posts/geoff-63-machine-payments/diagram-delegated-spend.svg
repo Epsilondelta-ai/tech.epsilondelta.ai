@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">신원 확인과 지출 위임</title>
+  <desc id="desc">신원은 별도로 검증합니다. 지출은 허용 수취인, 한도, 만료를 확인한 후, 병렬 요청이 같은 예산을 쓰지 않도록 먼저 예약하고 정산합니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0l8 4-8 4z" fill="#416b69"/>
+    </marker>
+  </defs>
+  <rect width="640" height="424" rx="16" fill="#f6eddd"/>
+  <g font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="#142e39">
+    <rect x="32" y="30" width="576" height="76" rx="10" fill="#fffaf1" stroke="#a7bbb5" stroke-width="2"/>
+    <text x="52" y="78" font-size="31" font-weight="700">신원 확인</text>
+    <text x="233" y="77" font-size="27">요청 주체를 별도로 검증</text>
+    <rect x="32" y="128" width="576" height="264" rx="12" fill="#dce8df"/>
+    <text x="52" y="181" font-size="32" font-weight="700">지출 위임</text>
+    <text x="52" y="224" font-size="27">허용 수취인 · 한도 · 만료 확인</text>
+    <path d="M52 246h536" stroke="#9bb0a7" stroke-width="2"/>
+    <rect x="52" y="264" width="246" height="58" rx="8" fill="#f1cc85"/>
+    <rect x="359" y="264" width="229" height="58" rx="8" fill="#215a56"/>
+    <path d="M310 293h36" stroke="#416b69" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="175" y="302" font-size="29" text-anchor="middle" font-weight="700">예산 예약</text>
+    <text x="473" y="302" font-size="29" text-anchor="middle" font-weight="700" fill="#fffaf1">정산</text>
+    <text x="52" y="363" font-size="26">병렬 요청이 같은 예산을 쓰지 않게 예약</text>
+  </g>
+</svg>
